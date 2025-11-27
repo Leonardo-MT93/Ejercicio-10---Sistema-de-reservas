@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.Controller">
+   <children>
+      
+      <TableView fx:id="tablaHabitaciones" layoutX="14.0" layoutY="50.0" prefHeight="280.0" prefWidth="572.0">
+        <columns>
+            <TableColumn fx:id="colNumero" text="Número" prefWidth="150.0"/>
+            <TableColumn fx:id="colTipo" text="Tipo" prefWidth="200.0"/>
+            <TableColumn fx:id="colEstado" text="Estado" prefWidth="220.0"/>
+        </columns>
+      </TableView>
+      
+      <Button fx:id="btnReservar" text="Reservar" layoutX="14.0" layoutY="350.0" onAction="#abrirVistaRegistro"/>
+      <Button fx:id="btnLiberar" text="Liberar Habitación" layoutX="100.0" layoutY="350.0" onAction="#liberarHabitacion"/>
+      <Button fx:id="btnHistorial" text="Ver Historial" layoutX="240.0" layoutY="350.0" onAction="#abrirVistaHistorial"/>
+      
+   </children>
+</AnchorPane>

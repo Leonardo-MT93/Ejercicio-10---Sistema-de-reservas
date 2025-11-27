@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="700.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.ControllerHistorial">
+   <children>
+      <Label text="Historial de Reservas" layoutX="14.0" layoutY="14.0" style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+      
+      <TableView fx:id="tablaReservas" layoutX="14.0" layoutY="50.0" prefHeight="300.0" prefWidth="672.0">
+        <columns>
+            <TableColumn fx:id="colHabitacion" text="Habitación" prefWidth="100.0"/>
+            <TableColumn fx:id="colTipoHab" text="Tipo" prefWidth="120.0"/>
+            <TableColumn fx:id="colCliente" text="Cliente" prefWidth="180.0"/>
+            <TableColumn fx:id="colDni" text="DNI" prefWidth="120.0"/>
+            <TableColumn fx:id="colFecha" text="Fecha" prefWidth="150.0"/>
+        </columns>
+      </TableView>
+      
+      <Button text="Cerrar" layoutX="320.0" layoutY="360.0" onAction="#cerrar"/>
+      
+   </children>
+</AnchorPane>
